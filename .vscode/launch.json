@@ -8,7 +8,7 @@
             "name": ".NET Core Launch (web)",
             "type": "coreclr",
             "request": "launch",
-            "preLaunchTask": "build",
+            "preLaunchTask": "build-all",
             "program": "${workspaceFolder}/TeamBuilder.Api/bin/Debug/net8.0/TeamBuilder.Api.dll",
             "args": [],
             "cwd": "${workspaceFolder}/TeamBuilder.Api",
