@@ -5,6 +5,10 @@ export class ApiUrls {
     public static readonly MatchesEndpoint = 'Matches'
     public static readonly AuthenticationEndpoint = 'Authentication'
     public static get BaseUrl(): string {
+        if (import.meta.env.DEV) {
+            // dev server: the API runs on the same host (localhost, 127.0.0.1, LAN address, ...)
+            return `http://${location.hostname}:5032/`;
+        }
         if (location.href.includes('192.168.178.43')) {
             return 'http://192.168.178.43:5032/';
         }
