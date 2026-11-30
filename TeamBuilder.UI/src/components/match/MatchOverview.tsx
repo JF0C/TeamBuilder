@@ -5,7 +5,7 @@ import { matchTypeToString } from "../../mapping/matchTypeMapper";
 import { selectMatch, setDetailedMatch } from "../../store/matchReducer";
 import { millisToDateTimeString } from "../../mapping/timestampMapper";
 import { MatchTeamTable } from "./MatchTeamTable";
-import { NavLink } from "react-router-dom";
+import { NavLink } from "react-router";
 import { Paths } from "../../constants/Paths";
 import { totalPlayers } from "../../mapping/matchStatistics";
 

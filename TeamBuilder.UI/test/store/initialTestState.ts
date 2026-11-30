@@ -1,4 +1,5 @@
 import { initialAuthState } from "../../src/store/authReducer";
+import { initialDraftState } from "../../src/store/draftReducer";
 import { initialGroupMembersState } from "../../src/store/groupMembersReducer";
 import { initialGroupState } from "../../src/store/groupReducer";
 import { initialMatchState } from "../../src/store/matchReducer";
@@ -14,5 +15,6 @@ export const initialTestState: RootState = {
     groups: initialGroupState,
     groupMembers: initialGroupMembersState,
     auth: initialAuthState,
-    matchResume: initialMatchResumeState
+    matchResume: initialMatchResumeState,
+    draft: initialDraftState
 }

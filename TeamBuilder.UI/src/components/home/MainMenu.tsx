@@ -8,6 +8,7 @@ import { Roles } from "../../constants/Roles";
 import {
   faListDots,
   faPause,
+  faPeopleArrows,
   faRightFromBracket,
   faRightToBracket,
   faStar,
@@ -35,6 +36,12 @@ export const MainMenu: FunctionComponent = () => {
         to={Paths.MatchResumePath}
         label="Resume Matches"
         icon={faPause}
+      />
+
+      <MenuLink
+        to={Paths.DraftPath}
+        label="Draft"
+        icon={faPeopleArrows}
       />
 
       <MenuLink to={Paths.PlayersPath} label="Players" icon={faUsers} />

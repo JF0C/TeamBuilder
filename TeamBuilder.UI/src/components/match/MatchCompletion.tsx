@@ -1,7 +1,7 @@
 import { FunctionComponent } from "react";
 import { useAppDispatch, useAppSelector } from "../../store/store";
 import { Paths } from "../../constants/Paths";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import { TeamResult } from "./TeamResult";
 import { MatchTypeRadio } from "../shared/MatchTypeRadio";
 import { LoadingSpinner } from "../shared/LoadingSpinner";

@@ -2,7 +2,7 @@ import { FunctionComponent } from "react";
 import { useAppDispatch, useAppSelector } from "../../store/store";
 import { AuthProperties } from "../../constants/AuthProperties";
 import { Paths } from "../../constants/Paths";
-import { NavLink, useNavigate, useSearchParams } from "react-router-dom";
+import { NavLink, useNavigate, useSearchParams } from "react-router";
 import { LoadingSpinner } from "../shared/LoadingSpinner";
 import { LoginStateDto } from "../../dtos/auth/LoginStateDto";
 import { codeAuthorizationRequest } from "../../thunks/authThunk";

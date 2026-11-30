@@ -2,7 +2,7 @@ import { ChangeEvent, FunctionComponent, useState } from "react";
 import { useAppDispatch, useAppSelector } from "../../store/store";
 import { enqueueSnackbar } from "notistack";
 import { createUserRequest, registerUserRequest } from "../../thunks/authThunk";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import { Paths } from "../../constants/Paths";
 import { InfoText } from "../layout/InfoText";
 import { RadioGroup } from "../shared/RadioGroup";
