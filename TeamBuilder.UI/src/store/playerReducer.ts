@@ -48,6 +48,13 @@ export const playerSlice = createSlice({
             state.selected = [];
             state.queryFilter.exclude = state.selected.map(s => s.id);
         },
+        // Overrides which players are excluded from the query (e.g. by the draft page);
+        // null restores the exclusion of the players selected for a match.
+        setExcludedPlayers(state, action: PayloadAction<number[] | null>) {
+            state.queryFilter.exclude = action.payload ?? state.selected.map(s => s.id);
+            state.requestState = 'required';
+            state.players = null;
+        },
         setEditingPlayer(state, action: PayloadAction<PlayerDto|null>) {
             state.editingPlayer = action.payload;
         },
@@ -126,6 +133,7 @@ export const {
     selectPlayer,
     deselectPlayer,
     clearSelectedPlayers,
+    setExcludedPlayers,
     setEditingPlayer,
     reloadPlayers
 } = playerSlice.actions;

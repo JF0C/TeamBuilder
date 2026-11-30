@@ -1,6 +1,6 @@
 import { FunctionComponent, useState } from "react";
 import { NavBarLayout } from "../layout/NavbarLayout";
-import { useNavigate, useParams } from "react-router-dom";
+import { useNavigate, useParams } from "react-router";
 import { Paths } from "../../constants/Paths";
 import { millisToDateTimeString } from "../../mapping/timestampMapper";
 import { MatchTeamTable } from "./MatchTeamTable";

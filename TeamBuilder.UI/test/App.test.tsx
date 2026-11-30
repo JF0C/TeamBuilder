@@ -7,7 +7,7 @@ import { MainMenu } from '../src/components/home/MainMenu';
 import { initialTestState } from './store/initialTestState';
 import { initialAuthState } from '../src/store/authReducer';
 import { Roles } from '../src/constants/Roles';
-import { BrowserRouter } from 'react-router-dom';
+import { BrowserRouter } from 'react-router';
 
 describe('App', () => {
     it('renders the App component', () => {

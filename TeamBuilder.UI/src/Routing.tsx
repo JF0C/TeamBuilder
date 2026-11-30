@@ -15,11 +15,15 @@ import { MainMenu } from "./components/home/MainMenu";
 import { Teams } from "./components/teams/Teams";
 import { PlayerManagement } from "./components/players/PlayerManagement";
 import { MatchResume } from "./components/match/MatchResume";
+import { DraftSetup } from "./components/draft/DraftSetup";
+import { DraftOrder } from "./components/draft/DraftOrder";
 
 export const Routing: FunctionComponent = () => (
   <Routes>
     <Route path={""} element={<MainMenu />} />
     <Route path={Paths.SelectionPath} element={<PlayerSelection />} />
+    <Route path={Paths.DraftPath} element={<DraftSetup />} />
+    <Route path={Paths.DraftOrderPath} element={<DraftOrder />} />
     <Route path={Paths.TeamPath} element={<Teams />} />
     <Route path={Paths.PlayersPath} element={<PlayerManagement />} />
     <Route path={Paths.AdminMenuPath} element={<AdminMenu />} />

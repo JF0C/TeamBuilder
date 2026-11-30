@@ -7,6 +7,7 @@ import { authReducer } from './authReducer';
 import { groupMembersReducer } from './groupMembersReducer';
 import { userReducer } from './userReducer';
 import { matchResumeReducer } from './matchResumeReducer';
+import { draftReducer } from './draftReducer';
 
 const reducers = {
     players: playerReducer,
@@ -14,6 +15,7 @@ const reducers = {
     groupMembers: groupMembersReducer,
     match: matchReducer,
     matchResume: matchResumeReducer,
+    draft: draftReducer,
     auth: authReducer,
     users: userReducer
 }

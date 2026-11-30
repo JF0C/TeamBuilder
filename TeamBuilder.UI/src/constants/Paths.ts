@@ -9,6 +9,9 @@ export class Paths {
     public static readonly MatchDetailPath = '/match'
     public static readonly MatchResumePath = '/resume-matches'
 
+    public static readonly DraftPath = '/draft'
+    public static readonly DraftOrderPath = '/draft/order'
+
     public static readonly PlayersPath = '/players'
 
     public static readonly AdminMenuPath = '/admin'
